@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "popularity": 1200,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/b0/ae/a4/b0aea49646879a043ad9f6ec3002e99f.jpg",
+    "overview": "A thief who steals corporate secrets through dream-sharing technology. He is offered a final chance at redemption if he can achieve the impossible. Entering the subconscious, he faces dangers that blur the line between reality and illusion."
+  },
+  {
+    "id": 2,
+    "title": "THE 100",
+    "popularity": 980,
+    "original_language": "fr",
+    "poster_path": "https://i.pinimg.com/736x/16/ae/9e/16ae9ef1f8e8e6405d9b9508d1e3232d.jpg",
+    "overview": "A group of young survivors is sent to a ravaged Earth after generations in space. They must navigate a planet filled with dangers they never imagined. Trust, betrayal, and survival quickly become their new reality."
+  },
+  {
+    "id": 3,
+    "title": "The Last Hero",
+    "popularity": 1500,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/1200x/d8/91/84/d891843cfa92d582284eb978817bad1b.jpg",
+    "overview": "An epic tale of a lone warrior who must defend his people. Against overwhelming odds, he rises as the last hope for their survival. His courage inspires a nation to fight for freedom."
+  },
+  {
+    "id": 4,
+    "title": "Space Odyssey",
+    "popularity": 2000,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/30/8f/c3/308fc30ede6b0be02275992bdfa63ea4.jpg",
+    "overview": "A group of astronauts ventures into the unknown reaches of space. What begins as a mission of discovery turns into a battle for survival. The mysteries of the universe prove far more dangerous than expected."
+  },
+  {
+    "id": 5,
+    "title": "Romance in Paris",
+    "popularity": 870,
+    "original_language": "fr",
+    "poster_path": "https://i.pinimg.com/736x/62/15/02/6215026d4ccbc25e819a4d6788e41c79.jpg",
+    "overview": "A young couple falls in love against the backdrop of Paris. Their journey is filled with laughter, heartbreak, and unforgettable moments. In the city of love, destiny brings them together in unexpected ways."
+  },
+  {
+    "id": 6,
+    "title": "The Hidden Truth",
+    "popularity": 1340,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/ab/e3/8c/abe38c05f7a63566755b136335c5348d.jpg",
+    "overview": "A journalist stumbles upon secrets that could change the world. As he digs deeper, powerful forces rise to silence him. Every step uncovers more lies, putting his life at risk."
+  },
+  {
+    "id": 7,
+    "title": "Lost Island",
+    "popularity": 1120,
+    "original_language": "es",
+    "poster_path": "https://i.pinimg.com/736x/c0/53/75/c053753bd7c786df407b75f350a72ddb.jpg",
+    "overview": "A group of survivors is stranded on a mysterious island. They must fight hunger, nature, and their own fears. The island holds secrets that will change everything they thought they knew."
+  },
+  {
+    "id": 8,
+    "title": "Future Tech",
+    "popularity": 990,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/06/c5/64/06c564aaaed8048f5a43b99282ce5080.jpg",
+    "overview": "In a future ruled by artificial intelligence, humanity struggles for freedom. Technology that once promised progress now controls every aspect of life. One rebel group dares to fight back against the machines."
+  },
+  {
+    "id": 9,
+    "title": "Silent Shadows",
+    "popularity": 740,
+    "original_language": "jp",
+    "poster_path": "https://i.pinimg.com/736x/24/79/95/247995fc38e0383435befaeada09963b.jpg",
+    "overview": "A samurai is tasked with protecting his village from ruthless raiders. As danger grows, his honor and loyalty are put to the test. He must sacrifice everything to defend his people."
+  },
+  {
+    "id": 10,
+    "title": "The Final Heist",
+    "popularity": 1650,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/1200x/3d/06/7b/3d067b0b12bf368545d122f20ec85250.jpg",
+    "overview": "A group of skilled thieves prepares for one last job. With retirement in sight, the stakes have never been higher. Loyalties are tested as danger threatens to tear the team apart."
+  },
+
+  {
+    "id": 11,
+    "title": "Mystic River",
+    "popularity": 1020,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/4f/9f/52/4f9f52f9f5af63d088b3f22a5635c43f.jpg",
+    "overview": "A detective investigates strange events in a small town, uncovering a web of lies and dark family secrets that threaten to destroy everything he knows."
+  },
+  {
+    "id": 12,
+    "title": "Dragon's Legacy",
+    "popularity": 1800,
+    "original_language": "cn",
+    "poster_path": "https://i.pinimg.com/736x/01/86/af/0186afb55a9d84075c774e20066eff5d.jpg",
+    "overview": "A warrior discovers he is the last of the dragon clan, and must embark on a dangerous journey to restore balance to a kingdom on the edge of collapse."
+  },
+  {
+    "id": 13,
+    "title": "City Lights",
+    "popularity": 920,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/18/83/09/188309a2e96462afe8fa88cfdeebbaf5.jpg",
+    "overview": "A heartfelt drama about chasing dreams in the big city, where love and ambition collide in unexpected ways."
+  },
+  {
+    "id": 14,
+    "title": "Underwater World",
+    "popularity": 870,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/68/fa/d0/68fad089fd4b2e788d118678801b36b9.jpg",
+    "overview": "Explorers uncover a hidden civilization under the sea, facing mythical creatures and secrets that could change the fate of mankind."
+  },
+  {
+    "id": 15,
+    "title": "Time Traveler",
+    "popularity": 1450,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/1200x/23/2b/b6/232bb6cb1e7cb991dc4b9558f9868452.jpg",
+    "overview": "A scientist builds a machine to rewrite history, but soon learns that changing the past has dangerous and unforeseen consequences."
+  },
+  {
+    "id": 16,
+    "title": "Dark Secrets",
+    "popularity": 1310,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/0f/cf/32/0fcf32f39f545b71d602aaf77490655f.jpg",
+    "overview": "An old mansion hides secrets that nobody should uncover, and a group of strangers find themselves trapped within its haunted walls."
+  },
+  {
+    "id": 17,
+    "title": "Kingdoms at War",
+    "popularity": 2100,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/61/03/32/610332973907d6467d00074c77b47145.jpg",
+    "overview": "Two empires clash in an epic battle for survival, where loyalty, betrayal, and destiny will shape the fate of the kingdoms."
+  },
+  {
+    "id": 18,
+    "title": "The Comedian",
+    "popularity": 760,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/736x/a6/51/79/a651790064442a3f0d358deef54ffdf5.jpg",
+    "overview": "The life of a struggling stand-up comedian, torn between chasing his dream and facing the harsh realities of life."
+  },
+  {
+    "id": 19,
+    "title": "Haunted House",
+    "popularity": 890,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/1200x/91/e4/6f/91e46f87193c43b20168f418291601b8.jpg",
+    "overview": "A family moves into a house with a dark past, only to discover that the spirits within are far more dangerous than they imagined."
+  },
+  {
+    "id": 20,
+    "title": "Racing Dreams",
+    "popularity": 1380,
+    "original_language": "en",
+    "poster_path": "https://i.pinimg.com/1200x/a7/c4/31/a7c4318c74900086a30f8f4c20f767ff.jpg",
+    "overview": "A young racer dreams of becoming a world champion, pushing limits on and off the track in pursuit of glory."
+  }
+]
